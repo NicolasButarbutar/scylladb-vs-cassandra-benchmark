@@ -1,0 +1,50 @@
+{
+  "database": "scylladb",
+  "run_number": 2,
+  "timestamp": "2026-12-16T14:09:13.070102",
+  "concurrency": 64,
+  "metrics": {
+    "insert_100k": {
+      "total_ops": 100000,
+      "elapsed_sec": 47.6764,
+      "throughput_ops_sec": 2097.48,
+      "latency_avg_ms": 30.4326,
+      "latency_p95_ms": 45.174,
+      "latency_p99_ms": 69.1529
+    },
+    "read_by_key_10k": {
+      "total_ops": 10000,
+      "elapsed_sec": 8.4477,
+      "throughput_ops_sec": 1183.76,
+      "latency_avg_ms": 53.3363,
+      "latency_p95_ms": 43.0123,
+      "latency_p99_ms": 561.5231
+    },
+    "filter_aggregation_200": {
+      "total_ops": 200,
+      "elapsed_sec": 18.2045,
+      "throughput_ops_sec": 10.99,
+      "latency_avg_ms": 91.0195,
+      "latency_p95_ms": 138.7188,
+      "latency_p99_ms": 158.4391
+    },
+    "update_10k": {
+      "total_ops": 10000,
+      "elapsed_sec": 3.5195,
+      "throughput_ops_sec": 2841.33,
+      "latency_avg_ms": 22.1191,
+      "latency_p95_ms": 25.098,
+      "latency_p99_ms": 101.9939
+    }
+  },
+  "resource_usage": {
+    "after_insert": {
+      "memory_usage": "1.868GiB / 4GiB",
+      "disk_size_mb": 147.0
+    },
+    "final": {
+      "memory_usage": "1.869GiB / 4GiB",
+      "disk_size_mb": 147.0
+    }
+  }
+}
