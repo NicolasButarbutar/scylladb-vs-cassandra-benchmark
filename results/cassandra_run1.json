@@ -1,0 +1,50 @@
+{
+  "database": "cassandra",
+  "run_number": 1,
+  "timestamp": "2026-12-17T06:06:27.273618",
+  "concurrency": 64,
+  "metrics": {
+    "insert_100k": {
+      "total_ops": 100000,
+      "elapsed_sec": 99.8143,
+      "throughput_ops_sec": 1001.86,
+      "latency_avg_ms": 63.7305,
+      "latency_p95_ms": 94.9287,
+      "latency_p99_ms": 322.9744
+    },
+    "read_by_key_10k": {
+      "total_ops": 10000,
+      "elapsed_sec": 14.2635,
+      "throughput_ops_sec": 701.09,
+      "latency_avg_ms": 90.2001,
+      "latency_p95_ms": 81.7969,
+      "latency_p99_ms": 266.2833
+    },
+    "filter_aggregation_200": {
+      "total_ops": 200,
+      "elapsed_sec": 55.8366,
+      "throughput_ops_sec": 3.58,
+      "latency_avg_ms": 279.177,
+      "latency_p95_ms": 450.2709,
+      "latency_p99_ms": 500.3123
+    },
+    "update_10k": {
+      "total_ops": 10000,
+      "elapsed_sec": 7.4275,
+      "throughput_ops_sec": 1346.34,
+      "latency_avg_ms": 46.8263,
+      "latency_p95_ms": 50.0686,
+      "latency_p99_ms": 418.987
+    }
+  },
+  "resource_usage": {
+    "after_insert": {
+      "memory_usage": "2.555GiB / 4GiB",
+      "disk_size_mb": 291.0
+    },
+    "final": {
+      "memory_usage": "2.553GiB / 4GiB",
+      "disk_size_mb": 291.0
+    }
+  }
+}
