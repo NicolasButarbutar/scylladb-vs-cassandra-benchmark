@@ -1,0 +1,20 @@
+services:
+  scylladb:
+    image: scylladb/scylla:6.2
+    container_name: scylladb-bench
+    ports:
+      - "9042:9042"
+    command: --smp 2 --memory 2G --overprovisioned 1 --developer-mode 1 --reactor-backend=epoll
+    ulimits:
+      memlock: -1
+      nofile: 200000
+    deploy:
+      resources:
+        limits:
+          cpus: '2.0'
+          memory: 4G
+    volumes:
+      - scylladb_data:/var/lib/scylla
+
+volumes:
+  scylladb_data:
