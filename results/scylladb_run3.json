@@ -1,50 +1,50 @@
 {
   "database": "scylladb",
   "run_number": 3,
-  "timestamp": "2026-12-16T14:11:09.459194",
+  "timestamp": "2026-12-16T14:26:42.804943",
   "concurrency": 64,
   "metrics": {
     "insert_100k": {
       "total_ops": 100000,
-      "elapsed_sec": 54.3487,
-      "throughput_ops_sec": 1839.97,
-      "latency_avg_ms": 34.6682,
-      "latency_p95_ms": 49.689,
-      "latency_p99_ms": 66.7058
+      "elapsed_sec": 43.6911,
+      "throughput_ops_sec": 2288.8,
+      "latency_avg_ms": 27.5966,
+      "latency_p95_ms": 36.8209,
+      "latency_p99_ms": 50.0862
     },
     "read_by_key_10k": {
       "total_ops": 10000,
-      "elapsed_sec": 7.8671,
-      "throughput_ops_sec": 1271.12,
-      "latency_avg_ms": 49.8045,
-      "latency_p95_ms": 42.3088,
-      "latency_p99_ms": 559.4611
+      "elapsed_sec": 8.2381,
+      "throughput_ops_sec": 1213.88,
+      "latency_avg_ms": 51.875,
+      "latency_p95_ms": 41.4554,
+      "latency_p99_ms": 567.8879
     },
     "filter_aggregation_200": {
       "total_ops": 200,
-      "elapsed_sec": 18.7962,
-      "throughput_ops_sec": 10.64,
-      "latency_avg_ms": 93.9778,
-      "latency_p95_ms": 145.9259,
-      "latency_p99_ms": 159.9522
+      "elapsed_sec": 18.7016,
+      "throughput_ops_sec": 10.69,
+      "latency_avg_ms": 93.505,
+      "latency_p95_ms": 139.6699,
+      "latency_p99_ms": 157.5364
     },
     "update_10k": {
       "total_ops": 10000,
-      "elapsed_sec": 4.0243,
-      "throughput_ops_sec": 2484.9,
-      "latency_avg_ms": 21.3362,
-      "latency_p95_ms": 24.819,
-      "latency_p99_ms": 306.9347
+      "elapsed_sec": 3.6041,
+      "throughput_ops_sec": 2774.6,
+      "latency_avg_ms": 22.539,
+      "latency_p95_ms": 26.1499,
+      "latency_p99_ms": 97.725
     }
   },
   "resource_usage": {
     "after_insert": {
-      "memory_usage": "1.874GiB / 4GiB",
-      "disk_size_mb": 211.0
+      "memory_usage": "1.885GiB / 4GiB",
+      "disk_size_mb": 441.0
     },
     "final": {
-      "memory_usage": "1.874GiB / 4GiB",
-      "disk_size_mb": 211.0
+      "memory_usage": "1.885GiB / 4GiB",
+      "disk_size_mb": 441.0
     }
   }
 }
